@@ -3,8 +3,8 @@ class Prwarden < Formula
 
   desc "Self-hosted AI pull-request reviewer built on your AI and GitHub CLIs"
   homepage "https://github.com/bruha/prwarden"
-  url "https://github.com/bruha/prwarden/archive/refs/tags/v4.9.0.tar.gz"
-  sha256 "d6de13e7d1d3150b1c41949ccb4b36c0cf10031340efbfa1f65ead207928d726"
+  url "https://github.com/bruha/prwarden/archive/refs/tags/v4.9.1.tar.gz"
+  sha256 "ee12a49b43388c64c00fdf926b832b617e6415b035aeb17810c2226fca245309"
   license "Apache-2.0"
 
   depends_on "gh"
